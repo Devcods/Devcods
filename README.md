@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mann Patel
 
-<!--
-**Devcods/Devcods** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate from the University of Lethbridge, based in Edmonton, Alberta. I build Python apps and AI tools, and I'm looking for my first role in IT.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Built with |
+|---|---|---|
+| [AI Document Q&A Chatbot](https://github.com/Devcods/project-ai-chatbot) | Upload a PDF and ask questions about it | Python, Streamlit, LangChain, OpenAI, Chroma |
+| [AI Structured Output Extractor](https://github.com/Devcods/ai-structured-output-extractor) | An API that turns plain text into structured JSON | Python, FastAPI, OpenAI, Pydantic |
+| [Machine Learning Practice](https://github.com/Devcods/machine-learning-practice) | Small regression and classification examples | Python, scikit-learn, XGBoost, Pandas |
+
+## Skills
+
+Python, C++, Git, Linux, Streamlit, FastAPI, LangChain, Pandas, scikit-learn
